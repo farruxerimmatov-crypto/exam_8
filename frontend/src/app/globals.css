@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --sidebar-width: 240px; }
+
+body { @apply bg-gray-50 text-gray-900 font-sans; }
+
+.card { @apply bg-white rounded-xl border border-gray-200 shadow-sm; }
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all; }
+.btn-primary { @apply btn bg-primary text-white hover:bg-primary-dark; }
+.btn-outline { @apply btn border border-gray-300 hover:bg-gray-50; }
+.input { @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary; }
+.badge { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium; }
+.badge-green { @apply badge bg-green-100 text-green-700; }
+.badge-red { @apply badge bg-red-100 text-red-700; }
+.badge-yellow { @apply badge bg-yellow-100 text-yellow-700; }
+.badge-gray { @apply badge bg-gray-100 text-gray-600; }
